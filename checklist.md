@@ -1,4 +1,4 @@
-# 11/27/2026 commit
+# 12/05/2026 commit
 
 ## Implemented:
 
@@ -11,16 +11,16 @@
 - displays jacob's health and remaining slimes
 - slimes change sprite sets when they are aggressive
 - character movement, collision, and combat fleshed out
+- last sprite stays on screen in a death state
+- jacob walks off screen and slime is zoomed in on when "next level" is pressed
 
 ## Next steps:
 
 **for story**
-- temp sprites for dead slimes
-- keep track of final dead slime
-- jacob walks off screen when "next level" is clicked
-- zoom in on dead slime
+- temp sprite for dead slime
 - fade into two sprite full screen picture of slime family. this can be placeholder
 
 **other**
 - make main menu for game (play, settings, and credits)
 - begin art process
+- make death animation for slimes that disappear
